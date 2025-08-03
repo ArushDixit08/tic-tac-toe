@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <main>
+        <h1>Tic-Tac-Toe</h1>
+        <div class="namebox" id = 'namebox'>
+            <input id="p1" class ='name' placeholder="Player 1"></input>
+            <input id="p2" class ='name' placeholder="Player 2"></input>
+            <button id="submit" onclick="submitbutton()">SUBMIT</button>
+        </div>
+        <div id="gamearea">
+        <div class = "container">
+            <div class = "game">
+                <button onclick="playmove('b1')" class = "box" id = "b1"></button>
+                <button onclick="playmove('b2')" class = "box" id = "b2"></button>
+                <button onclick="playmove('b3')" class = "box" id = "b3"></button>
+                <button onclick="playmove('b4')" class = "box" id = "b4"></button>
+                <button onclick="playmove('b5')" class = "box" id = "b5"></button>
+                <button onclick="playmove('b6')" class = "box" id = "b6"></button>
+                <button onclick="playmove('b7')" class = "box" id = "b7"></button>
+                <button onclick="playmove('b8')" class = "box" id = "b8"></button>
+                <button onclick="playmove('b9')" class = "box" id = "b9"></button>
+                <button onclick="reset()" class ="r">Reset</button>
+            </div>
+        </div>
+
+       </div> 
+       
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
